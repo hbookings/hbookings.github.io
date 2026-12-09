@@ -1955,7 +1955,7 @@
                          type="text"
                          id="destino"
                          name="destino"
-                         placeholder"Ville ou destination"
+                         placeholder="Ville ou destination"
                          required
                      >
 
@@ -2875,7 +2875,7 @@
                  <textarea
                      id="observaciones"
                      name="observaciones"
-                     placeholder"Saisissez toute information complémentaire ici..."
+                     placeholder="Saisissez toute information complémentaire ici..."
                  ></textarea>
 
              </div>
@@ -4609,7 +4609,7 @@ const hoy =
 ${(() => {
     const diferenciaStandard = obtenerDiferenciaPaxHabitacionesStandard();
 
-    if (diferenciaStandard === 0) return "";
+    
 
     return `
         <tr>
@@ -4627,7 +4627,7 @@ ${(() => {
 ${(() => {
     const diferenciaEspecial = obtenerDiferenciaPaxHabitacionesEspeciales();
 
-    if (diferenciaEspecial === 0) return "";
+    
 
     return `
         <tr>
@@ -4746,16 +4746,16 @@ const hayDescuadreAdmin =
 
 const avisoTotales = hayDescuadreAdmin ? `
     <div style="margin:18px 0 10px;padding:12px;border:1px solid #b94a48;border-radius:5px;background:#ffffff;color:#8a1f1f;font-weight:700;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.4;">
-        LES DONNÉES SAISIES DANS LES RUBRIQUES « NOMBRE DE PERSONNES » ET « NOMBRE DE CHAMBRES » NE CORRESPONDENT PAS.<br>
-        VEUILLEZ LES VÉRIFIER.
+        LOS DATOS INTRODUCIDOS EN LOS APARTADOS «NÚMERO DE PERSONAS» Y «NÚMERO DE HABITACIONES» NO COINCIDEN.<br>
+        POR FAVOR, REVÍSELOS.
     
 <div style="margin-top:12px;padding:10px;border:1px solid #ccc;border-radius:5px;color:#333;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:400;">
     <div style="display:flex;justify-content:space-between;padding:5px 0;color:#333;font-weight:400;">
-        <span style="font-weight:600;color:#333;">ÉCART DE PERSONNES – CHAMBRES STANDARD</span>
+        <span style="font-weight:600;color:#333;">DIFERENCIA PAX HABITACIONES ESTÁNDAR</span>
         <span style="font-weight:600;color:#333;">${formatearDiferencia(diferenciaPaxStandard)}</span>
     </div>
     <div style="display:flex;justify-content:space-between;padding:5px 0;color:#333;font-weight:400;">
-        <span style="font-weight:600;color:#333;">ÉCART DE PERSONNES – CHAMBRES SPÉCIALES</span>
+        <span style="font-weight:600;color:#333;">DIFERENCIA PAX HABITACIONES ESPECIALES</span>
         <span style="font-weight:600;color:#333;">${formatearDiferencia(diferenciaPaxEspeciales)}</span>
     </div>
 </div>
