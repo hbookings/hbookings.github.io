@@ -2143,7 +2143,7 @@
 
                          <div class="persons-section-row">
                              <div class="persons-section-label">
-                                 Babies (aged 0 to 3)
+                                 Infants (aged 0 to 3)
                              </div>
                              <div class="persons-section-value">
                                  <select id="bebes" name="bebes"></select>
@@ -2152,7 +2152,7 @@
 
                          <div class="persons-section-row">
                              <div class="persons-section-label">
-                                 Babies requiring a Cot
+                                 Infants requiring a Cot
                              </div>
                              <div class="persons-section-value">
                                  <select id="cunas" name="cunas"></select>
@@ -2209,7 +2209,7 @@
 
                          <div class="persons-section-row">
                              <div class="persons-section-label">
-                                 Babies (aged 0 to 3)
+                                 Infants (aged 0 to 3)
                              </div>
                              <div class="persons-section-value">
                                  <select id="familiarBebes" name="familiarBebes"></select>
@@ -2218,7 +2218,7 @@
 
                          <div class="persons-section-row">
                              <div class="persons-section-label">
-                                 Babies requiring a Cot
+                                 Infants requiring a Cot
                              </div>
                              <div class="persons-section-value">
                                  <select id="familiarCunas" name="familiarCunas"></select>
@@ -4407,10 +4407,10 @@ const hoy =
 
     <tr>
         <td style="border:1px solid #bbb;border-right:4px solid #000;">
-            <strong>Babies (aged 0 to 3):</strong> ${obtenerValor("bebes")}
+            <strong>Infants (aged 0 to 3):</strong> ${obtenerValor("bebes")}
         </td>
         <td style="border:1px solid #bbb;">
-            <strong>Babies (aged 0 to 3):</strong> ${
+            <strong>Infants (aged 0 to 3):</strong> ${
                 obtenerValor("familiarBebes") +
                 obtenerValor("juniorBebes") +
                 obtenerValor("superiorBebes") +
@@ -4421,10 +4421,10 @@ const hoy =
 
     <tr>
         <td style="border:1px solid #bbb;border-right:4px solid #000;">
-            <strong>Babies + Cot:</strong> ${obtenerValor("cunas")}
+            <strong>Infants + Cot:</strong> ${obtenerValor("cunas")}
         </td>
         <td style="border:1px solid #bbb;">
-            <strong>Babies + Cot:</strong> ${
+            <strong>Infants + Cot:</strong> ${
                 obtenerValor("familiarCunas") +
                 obtenerValor("juniorCunas") +
                 obtenerValor("superiorCunas") +
@@ -4485,14 +4485,14 @@ const hoy =
                      </tr>
                      <tr>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:left;">TYPE</th>
-                         <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:7%;font-weight:700;">ROOMS</th>
+                         <th style="border:1px solid #bbb;font-size:11px;background:#f5f5f5;text-align:center;width:7%;font-weight:700;">ROOMS</th>
                          <th style="border:1px solid #bbb;font-size:10px;border-right:4px solid #000;background:#f5f5f5;text-align:center;width:7%;font-weight:700;">GUESTS</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:left;">TYPE</th>
-                         <th style="border:1px solid #bbb;font-size:10px;background:#f5f5f5;text-align:center;width:6.1667%;">ROOMS</th>
+                         <th style="border:1px solid #bbb;font-size:11px;background:#f5f5f5;text-align:center;width:6.1667%;">ROOMS</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">AD</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">CHI</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">INF</th>
-                         <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">INF+COT</th>
+                         <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">INF+<br>COT</th>
                          <th style="border:1px solid #bbb;font-size:9px;background:#f5f5f5;text-align:center;width:6.1665%;">GUESTS</th>
                      </tr>
                      <tr>
@@ -4556,13 +4556,13 @@ const hoy =
                          <td style="border:1px solid #bbb;text-align:center;font-weight:700;">${usuarioFamilyAdults + usuarioFamilyNinos + usuarioFamilyBebes + usuarioFamilyCunas + usuarioJuniorAdults + usuarioJuniorNinos + usuarioJuniorBebes + usuarioJuniorCunas + usuarioSuperiorAdults + usuarioSuperiorNinos + usuarioSuperiorBebes + usuarioSuperiorCunas + usuarioSuiteAdults + usuarioSuiteNinos + usuarioSuiteBebes + usuarioSuiteCunas}</td>
                      </tr>
 <tr>
-    <td colspan="2" style="border:1px solid #bbb;text-align:right;"><strong>Babies</strong></td>
+    <td colspan="2" style="border:1px solid #bbb;text-align:right;"><strong>Infants</strong></td>
     <td style="border:1px solid #bbb;border-right:4px solid #000;text-align:center;">${obtenerValor("bebes")}</td>
     <td colspan="7" style="border:1px solid #bbb;"></td>
 </tr>
 
 <tr>
-    <td colspan="2" style="border:1px solid #bbb;text-align:right;"><strong>Babies + Cot</strong></td>
+    <td colspan="2" style="border:1px solid #bbb;text-align:right;"><strong>Infants + Cot</strong></td>
     <td style="border:1px solid #bbb;border-right:4px solid #000;text-align:center;">${obtenerValor("cunas")}</td>
     <td colspan="7" style="border:1px solid #bbb;"></td>
 </tr>
@@ -4598,14 +4598,14 @@ const hoy =
 </tr>
 
 <tr>
-    <td style="border:1px solid #bbb;text-align:left;">Babies (aged 0 to 3)</td>
+    <td style="border:1px solid #bbb;text-align:left;">Infants (aged 0 to 3)</td>
     <td style="border:1px solid #bbb;text-align:center;">
         ${totales.bebes}
     </td>
 </tr>
 
 <tr>
-    <td style="border:1px solid #bbb;text-align:left;">Babies + Cot</td>
+    <td style="border:1px solid #bbb;text-align:left;">Infants + Cot</td>
     <td style="border:1px solid #bbb;text-align:center;">
         ${totales.cunas}
     </td>
