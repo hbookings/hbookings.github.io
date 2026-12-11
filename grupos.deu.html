@@ -4683,7 +4683,8 @@ ${(() => {
                      </table>
                  </div>
 
-                 
+
+
 ${(() => {
     const hayDescuadreEmail =
         obtenerDiferenciaPaxHabitacionesStandard() !== 0 ||
@@ -4692,12 +4693,13 @@ ${(() => {
         obtenerDiferenciaPaxHabitacionesEspecialesPorCategoria("bebes") !== 0 ||
         obtenerDiferenciaPaxHabitacionesEspecialesPorCategoria("cunas") !== 0;
 
-    if (!hayDescuadreEmail) return "";
-
     return `
         <div style="margin:18px 0 10px;padding:12px;border:1px solid #b94a48;border-radius:5px;background:#ffffff;color:#8a1f1f;font-weight:700;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.4;">
-            DIE ANGABEN IN DEN ABSCHNITTEN „ANZAHL DER GÄSTE“ UND „ANZAHL DER ZIMMER“ STIMMEN NICHT ÜBEREIN.<br>
-            BITTE ÜBERPRÜFEN SIE DIE ANGABEN.
+
+            ${hayDescuadreEmail ? `
+                DIE ANGABEN IN DEN ABSCHNITTEN „ANZAHL DER GÄSTE“ UND „ANZAHL DER ZIMMER“ STIMMEN NICHT ÜBEREIN.<br>
+                BITTE ÜBERPRÜFEN SIE DIE ANGABEN.
+            ` : ""}
 
             <div style="margin-top:12px;padding:10px;border:1px solid #ccc;border-radius:5px;color:#333;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:400;">
                 <div style="display:flex;justify-content:space-between;padding:5px 0;color:#333;font-weight:400;">
