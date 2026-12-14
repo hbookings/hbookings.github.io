@@ -2105,7 +2105,7 @@
          <section class="form-section">
 
              <h2 class="form-section-title">
-                 Numero di ospiti
+                 Numero di persone
              </h2>
 
              <div class="persons-section">
@@ -2729,7 +2729,7 @@
                 <tr>
                     <td>BAM</td>
                     <td id="resumenStandardNI"></td>
-                    <td>DBL</td>
+                    <td>DOPP</td>
                     <td id="resumenHabitacionesDouble"></td>
                     <td id="resumenCapacidadDouble" class="summary-standard-edge"></td>
                     <td>BAM</td>
@@ -3687,7 +3687,7 @@ actualizarSummary();
 if (resumenCheckMessage) {
     if (standardDescuadre || especialDescuadre) {
         resumenCheckMessage.innerHTML =
-            "I DATI INSERITI NELLE SEZIONI «NUMERO DI PERSONE» E «NUMERO DI CAMERE» NON COINCIDONO.<br>PER FAVORE, VERIFICARE.";
+            "I DATI INSERITI NELLE SEZIONI «Numero di persone» E «Numero di camere» NON COINCIDONO.<br>PER FAVORE, VERIFICARE.";
 
         resumenCheckMessage.classList.add("show");
     } else {
@@ -4502,7 +4502,7 @@ const hoy =
                          <td style="border:1px solid #bbb;text-align:center;font-weight:700;">${usuarioFamiliarAdults + usuarioFamiliarNinos + usuarioFamiliarBebes + usuarioFamiliarCunas}</td>
                      </tr>
                      <tr>
-                         <td style="border:1px solid #bbb;"><strong>Doble (Cama doble)</strong></td>
+                         <td style="border:1px solid #bbb;"><strong>C. Doppie (Letto matrimoniale)</strong></td>
                          <td style="border:1px solid #bbb;text-align:center;">${doblesDouble}</td>
                          <td style="border:1px solid #bbb;border-right:4px solid #000;text-align:center;">${(parseInt(doblesDouble,10)||0)*2}</td>
                          <td style="border:1px solid #bbb;"><strong>Junior</strong></td>
@@ -4514,7 +4514,7 @@ const hoy =
                          <td style="border:1px solid #bbb;text-align:center;font-weight:700;">${usuarioJuniorAdults + usuarioJuniorNinos + usuarioJuniorBebes + usuarioJuniorCunas}</td>
                      </tr>
                      <tr>
-                         <td style="border:1px solid #bbb;"><strong>Doble (Camas individuales)</strong></td>
+                         <td style="border:1px solid #bbb;"><strong>C. Doppie (Due letti singoli)</strong></td>
                          <td style="border:1px solid #bbb;text-align:center;">${doblesTwin}</td>
                          <td style="border:1px solid #bbb;border-right:4px solid #000;text-align:center;">${(parseInt(doblesTwin,10)||0)*2}</td>
                          <td style="border:1px solid #bbb;"><strong>Superior</strong></td>
