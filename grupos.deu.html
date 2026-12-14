@@ -3687,7 +3687,7 @@ actualizarSummary();
 if (resumenCheckMessage) {
     if (standardDescuadre || especialDescuadre) {
         resumenCheckMessage.innerHTML =
-            "DIE ANGABEN IN DEN ABSCHNITTEN „ANZAHL DER GÄSTE“ UND „ANZAHL DER ZIMMER“ STIMMEN NICHT ÜBEREIN.<br>BITTE ÜBERPRÜFEN SIE DIE ANGABEN.";
+            "DIE ANGABEN IN DEN ABSCHNITTEN „Anzahl der Gäste“ UND „Anzahl der Zimmer“ STIMMEN NICHT ÜBEREIN.<br>BITTE ÜBERPRÜFEN SIE DIE ANGABEN.";
 
         resumenCheckMessage.classList.add("show");
     } else {
@@ -4483,7 +4483,7 @@ const hoy =
 
                          <th style="border:1px solid #bbb;border-right:4px solid #000;background:#f5f5f5;text-align:center;width:7%;font-weight:700;">GÄSTE</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:left;">TYPE</th>
-                         <th style="border:1px solid #bbb;font-size:10px;background:#f5f5f5;text-align:center;width:6.1667%;">ZIMMER</th>
+                         <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">ZIMMER</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">ERW</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">KIN</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">BAB</th>
@@ -4514,10 +4514,8 @@ const hoy =
                          <td style="border:1px solid #bbb;text-align:center;">${usuarioJuniorCunas}</td>
                          <td style="border:1px solid #bbb;text-align:center;font-weight:700;">${usuarioJuniorAdults + usuarioJuniorNinos + usuarioJuniorBebes + usuarioJuniorCunas}</td>
                      </tr>
-                     <tr>
-                         <td style="border:1px solid #bbb;font-size:11px;">
-    <strong>Doppelzimmer (Zwei Einzelbetten)</strong>
-</td>
+                     <tr>                   
+                         <td style="border:1px solid #bbb;"><strong>Doppelzimmer (Zwei Einzelbetten)</strong></td>
                          <td style="border:1px solid #bbb;text-align:center;">${doblesTwin}</td>
                          <td style="border:1px solid #bbb;border-right:4px solid #000;text-align:center;">${(parseInt(doblesTwin,10)||0)*2}</td>
                          <td style="border:1px solid #bbb;"><strong>Superiorzimmer</strong></td>
