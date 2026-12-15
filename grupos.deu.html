@@ -642,6 +642,7 @@
     font-size: 8px;
     line-height: 1;
     font-weight: 500;
+    color: #333333;
 }
 
 .rooms-section-table > .rooms-section-row:last-child {
@@ -2382,13 +2383,20 @@
                 <!-- TOTAL STANDARD -->
 
                 <div class="rooms-section-row">
-                    <div class="rooms-section-label">
-                        ZIMMER GESAMT
-                    </div>
-                    <div class="rooms-section-value">
-                        <span id="totalHabitacionesStandardTabla"></span>
-                    </div>
-                </div>
+    <div class="rooms-section-label">
+        ZIMMER GESAMT
+    </div>
+    <div class="rooms-section-value" style="display:grid;grid-template-columns:70% 30%;padding:0;align-items:stretch;">
+        <div class="special-room-total">
+            <span id="totalHabitacionesStandardTabla" style="position:relative;top:3px;"></span>
+        </div>
+
+        <div class="special-room-total" style="border-left:1px solid #cccccc;">
+            <span class="special-room-total-label">GÄSTE GESAMT</span>
+            <span id="totalPaxStandardHabitacionesTabla"></span>
+        </div>
+    </div>
+</div>
 
             </div>
 
@@ -2633,7 +2641,7 @@
 
 
         <div class="total-box total-box-final">
-            <span class="total-box-label">GESAMTZAHL DER<br>Z I M ME R</span>
+            <span class="total-box-label">GESAMTZAHL DER<br>Z I M M E R</span>
             <span class="total-box-value" id="totalHabitaciones"></span>
         </div>
 
@@ -2693,11 +2701,11 @@
                     <th colspan="7" class="summary-sub-head summary-special-bold">EINGETRAGENE ZIMMER</th>
                 </tr>
                 <tr>
-                    <th rowspan="2">TYP</th>
-                    <th rowspan="2">ZIMMER</th>
+                    <th rowspan="2">ZIMMERART</th>
+                    <th rowspan="2">ANZAHL</th>
                     <th rowspan="2" class="summary-standard-edge">GÄSTE GESAMT</th>
-                    <th rowspan="2">TYP</th>
-                    <th rowspan="2">ZIMMER</th>
+                    <th rowspan="2">ZIMMERART</th>
+                    <th rowspan="2">ANZAHL</th>
                     <th colspan="4">GÄSTE</th>
                     <th rowspan="2" class="summary-special-bold">GÄSTE GESAMT</th>
                 </tr>
@@ -3392,6 +3400,15 @@ if (totalPaxStandardElemento) {
     totalPaxStandardElemento.textContent =
         totalPaxStandard;
 }
+
+const totalPaxStandardHabitacionesTablaElemento =
+    document.getElementById("totalPaxStandardHabitacionesTabla");
+
+if (totalPaxStandardHabitacionesTablaElemento) {
+    totalPaxStandardHabitacionesTablaElemento.textContent =
+        totalPaxStandard;
+}
+
 
 const totalPaxEspecialesElemento =
     document.getElementById("totalPaxEspeciales");
