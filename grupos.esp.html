@@ -3405,13 +3405,6 @@ if (totalPaxStandardElemento) {
         totalPaxStandard;
 }
 
-const totalPaxStandardHabitacionesTablaElemento =
-    document.getElementById("totalPaxStandardHabitacionesTabla");
-
-if (totalPaxStandardHabitacionesTablaElemento) {
-    totalPaxStandardHabitacionesTablaElemento.textContent =
-        totalPaxStandard;
-}
 
 const totalPaxEspecialesElemento =
     document.getElementById("totalPaxEspeciales");
@@ -3784,7 +3777,20 @@ if (diferenciasPaxHabitaciones) {
     }
 });
 
-     }
+
+
+const totalPaxStandardHabitacionesTablaElemento =
+    document.getElementById("totalPaxStandardHabitacionesTabla");
+
+const resumenStandardCapacidadTotalElemento =
+    document.getElementById("resumenStandardCapacidadTotal");
+
+if (totalPaxStandardHabitacionesTablaElemento && resumenStandardCapacidadTotalElemento) {
+    totalPaxStandardHabitacionesTablaElemento.textContent =
+        resumenStandardCapacidadTotalElemento.textContent;
+}
+
+}
 
 
 /* =========================
