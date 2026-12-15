@@ -642,6 +642,7 @@
     font-size: 8px;
     line-height: 1;
     font-weight: 500;
+    
 }
 
 .rooms-section-table > .rooms-section-row:last-child {
@@ -659,7 +660,7 @@
     box-sizing: border-box !important;
     overflow: hidden;
     background-color: #ffffff !important;
-    color: #333333 !important;
+    color: #1e3d70 !important;
 }
 
 .special-room-total-row .special-room-total-summary {
@@ -690,7 +691,10 @@
     font-size: 8px;
     line-height: 1.1;
     text-align: center;
+    color: #333333;
+
 }
+
 
 .special-room-total-summary span:last-child {
     margin-top: 3px;
@@ -738,6 +742,7 @@
 
     font-size: 12px;
 }
+
 
 
     /* =========================
@@ -2379,21 +2384,27 @@
                 </div>
 
 
-                <!-- TOTAL STANDARD -->
+                
+<!-- TOTAL STANDARD -->
 
-                <div class="rooms-section-row">
-                    <div class="rooms-section-label">
-                        TOTAL DE HABITACIONES
-                    </div>
-                    <div class="rooms-section-value">
-                        <span id="totalHabitacionesStandardTabla"></span>
-                    </div>
-                </div>
-
-            </div>
-
+<div class="rooms-section-row">
+    <div class="rooms-section-label">
+        TOTAL DE HABITACIONES
+    </div>
+    <div class="rooms-section-value" style="display:grid;grid-template-columns:70% 30%;padding:0;align-items:stretch;">
+        <div class="special-room-total">
+            <span id="totalHabitacionesStandardTabla" style="position:relative;top:3px;"></span>
         </div>
 
+        <div class="special-room-total" style="border-left:1px solid #cccccc;">
+            <span class="special-room-total-label">TOTAL PAX</span>
+            <span id="totalPaxStandardHabitacionesTabla"></span>
+        </div>
+    </div>
+</div>
+
+            </div>
+        </div>
 
         <!-- ROOMS ESPECIALES -->
 
@@ -2547,7 +2558,7 @@
                 <div class="rooms-section-row special-room-total-row">
                     <div class="special-room-total-summary">
                         <div>
-                            <span>TOTAL DE HABITACIONES</span>
+                            <span>TOTAL HABS.</span>
                             <span id="totalHabitacionesEspecialesTabla"></span>
                         </div>
                         <div>
@@ -3390,6 +3401,14 @@ const totalPaxStandardElemento =
 
 if (totalPaxStandardElemento) {
     totalPaxStandardElemento.textContent =
+        totalPaxStandard;
+}
+
+const totalPaxStandardHabitacionesTablaElemento =
+    document.getElementById("totalPaxStandardHabitacionesTabla");
+
+if (totalPaxStandardHabitacionesTablaElemento) {
+    totalPaxStandardHabitacionesTablaElemento.textContent =
         totalPaxStandard;
 }
 

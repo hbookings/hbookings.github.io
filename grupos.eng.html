@@ -642,6 +642,7 @@
     font-size: 8px;
     line-height: 1;
     font-weight: 500;
+    color: #333333;
 }
 
 .rooms-section-table > .rooms-section-row:last-child {
@@ -2382,13 +2383,20 @@
                 <!-- TOTAL STANDARD -->
 
                 <div class="rooms-section-row">
-                    <div class="rooms-section-label">
-                        TOTAL ROOMS
-                    </div>
-                    <div class="rooms-section-value">
-                        <span id="totalHabitacionesStandardTabla"></span>
-                    </div>
-                </div>
+    <div class="rooms-section-label">
+        TOTAL ROOMS
+    </div>
+    <div class="rooms-section-value" style="display:grid;grid-template-columns:70% 30%;padding:0;align-items:stretch;">
+        <div class="special-room-total">
+            <span id="totalHabitacionesStandardTabla" style="position:relative;top:3px;"></span>
+        </div>
+
+        <div class="special-room-total" style="border-left:1px solid #cccccc;">
+            <span class="special-room-total-label">TOTAL GUESTS</span>
+            <span id="totalPaxStandardHabitacionesTabla"></span>
+        </div>
+    </div>
+</div>
 
             </div>
 
@@ -3395,6 +3403,14 @@ const totalPaxStandardElemento =
 
 if (totalPaxStandardElemento) {
     totalPaxStandardElemento.textContent =
+        totalPaxStandard;
+}
+
+const totalPaxStandardHabitacionesTablaElemento =
+    document.getElementById("totalPaxStandardHabitacionesTabla");
+
+if (totalPaxStandardHabitacionesTablaElemento) {
+    totalPaxStandardHabitacionesTablaElemento.textContent =
         totalPaxStandard;
 }
 
