@@ -689,7 +689,8 @@
 
 .special-room-total-summary span:first-child {
     font-size: 8px;
-    line-height: 1.1;
+    font-weight: 500;
+    line-height: 1;
     text-align: center;
 }
 
@@ -2452,7 +2453,7 @@
 
                 <div class="rooms-section-row special-room-row">
                     <div class="rooms-section-label">
-                        Juniorzimmer
+                        Junior-Suite
                     </div>
                     <div class="special-room-value">
                         <div class="special-room-quantity">
@@ -2486,7 +2487,7 @@
 
                 <div class="rooms-section-row special-room-row">
                     <div class="rooms-section-label">
-                        Superiorzimmer
+                        Superior-Zimmer
                     </div>
                     <div class="special-room-value">
                         <div class="special-room-quantity">
@@ -3696,7 +3697,7 @@ actualizarSummary();
 if (resumenCheckMessage) {
     if (standardDescuadre || especialDescuadre) {
         resumenCheckMessage.innerHTML =
-            "DIE ANGABEN IN DEN ABSCHNITTEN „Anzahl der Gäste“ UND „Anzahl der Zimmer“ STIMMEN NICHT ÜBEREIN.<br>BITTE ÜBERPRÜFEN SIE DIE ANGABEN.";
+            "DIE ANGABEN IN DEN ABSCHNITTEN „ Anzahl der Gäste “ UND „ Anzahl der Zimmer “ STIMMEN NICHT ÜBEREIN.<br>BITTE ÜBERPRÜFEN SIE DIE ANGABEN.";
 
         resumenCheckMessage.classList.add("show");
     } else {
@@ -4388,7 +4389,7 @@ const hoy =
         </th>
         <th width="50%" style="border:1px solid #bbb;background:#e9e9e9;text-align:center;">
             ANZAHL DER GÄSTE IN SPEZIALZIMMERN<br>
-            <span style="font-size:11px;font-weight:normal;">Familienzimmer, Juniorzimmer, Superiorzimmer, Suite</span>
+            <span style="font-size:11px;font-weight:normal;">Familienzimmer, Junior-Suite, Superior-Zimmer, Suite</span>
         </th>
     </tr>
 
@@ -4496,7 +4497,7 @@ const hoy =
                      </colgroup>
                      <tr>
                          <th colspan="3" style="border:1px solid #bbb;border-right:4px solid #000;background:#e9e9e9;text-align:center;width:38%;">NO. OF STANDARDZIMMER<br><span style="font-size:11px;font-weight:normal;">Einzel-, Doppel-, Drei- und Vierbettzimmer</span></th>
-                         <th colspan="7" style="border:1px solid #bbb;background:#e9e9e9;text-align:center;width:62%;">NO. OF SPEZIALZIMMER<br><span style="font-size:11px;font-weight:normal;">Familienzimmer, Juniorzimmer, Superiorzimmer, Suite</span></th>
+                         <th colspan="7" style="border:1px solid #bbb;background:#e9e9e9;text-align:center;width:62%;">NO. OF SPEZIALZIMMER<br><span style="font-size:11px;font-weight:normal;">Familienzimmer, Junior-Suite, Superior-Zimmer, Suite</span></th>
                      </tr>
                      <tr>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:left;">TYPE</th>
@@ -4504,7 +4505,7 @@ const hoy =
 
                          <th style="border:1px solid #bbb;border-right:4px solid #000;background:#f5f5f5;text-align:center;width:7%;font-weight:700;">GÄSTE</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:left;">TYPE</th>
-                         <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">ZIMMER</th>
+                         <th style="border:1px solid #bbb;font-size:11px;background:#f5f5f5;text-align:center;width:6.1667%;">ZIMMER</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">ERW</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">KIN</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">BAB</th>
@@ -4527,7 +4528,7 @@ const hoy =
                          <td style="border:1px solid #bbb;"><strong>Doppelzimmer (Doppelbett)</strong></td>
                          <td style="border:1px solid #bbb;text-align:center;">${doblesDouble}</td>
                          <td style="border:1px solid #bbb;border-right:4px solid #000;text-align:center;">${(parseInt(doblesDouble,10)||0)*2}</td>
-                         <td style="border:1px solid #bbb;"><strong>Juniorzimmer</strong></td>
+                         <td style="border:1px solid #bbb;"><strong>Junior-Suite</strong></td>
                          <td style="border:1px solid #bbb;text-align:center;">${junior}</td>
                          <td style="border:1px solid #bbb;text-align:center;">${usuarioJuniorAdults}</td>
                          <td style="border:1px solid #bbb;text-align:center;">${usuarioJuniorNinos}</td>
@@ -4539,7 +4540,7 @@ const hoy =
                          <td style="border:1px solid #bbb;"><strong>Doppelzimmer (Zwei Einzelbetten)</strong></td>
                          <td style="border:1px solid #bbb;text-align:center;">${doblesTwin}</td>
                          <td style="border:1px solid #bbb;border-right:4px solid #000;text-align:center;">${(parseInt(doblesTwin,10)||0)*2}</td>
-                         <td style="border:1px solid #bbb;"><strong>Superiorzimmer</strong></td>
+                         <td style="border:1px solid #bbb;"><strong>Superior-Zimmer</strong></td>
                          <td style="border:1px solid #bbb;text-align:center;">${superior}</td>
                          <td style="border:1px solid #bbb;text-align:center;">${usuarioSuperiorAdults}</td>
                          <td style="border:1px solid #bbb;text-align:center;">${usuarioSuperiorNinos}</td>
@@ -4717,7 +4718,7 @@ ${(() => {
     return `
         <div style="margin:18px 0 10px;padding:12px;border:1px solid #b94a48;border-radius:5px;background:#ffffff;color:#8a1f1f;font-weight:700;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.4;">
 
-                DIE ANGABEN IN DEN ABSCHNITTEN „ANZAHL DER GÄSTE“ UND „ANZAHL DER ZIMMER“ STIMMEN NICHT ÜBEREIN.<br>
+                DIE ANGABEN IN DEN ABSCHNITTEN „ ANZAHL DER GÄSTE “ UND „ ANZAHL DER ZIMMER “ STIMMEN NICHT ÜBEREIN.<br>
                 BITTE ÜBERPRÜFEN SIE DIE ANGABEN.
             
 
@@ -5064,7 +5065,7 @@ resumen_pax_total:
                  tipoGrupo,
 
                           observaciones:
-                 observaciones || "Keine Angabe"
+                 observaciones || "Sin comentarios"
 
          };
 

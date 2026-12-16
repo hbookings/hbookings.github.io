@@ -689,7 +689,8 @@
 
 .special-room-total-summary span:first-child {
     font-size: 8px;
-    line-height: 1.1;
+    font-weight: 500;
+    line-height: 1;
     text-align: center;
 }
 
@@ -3702,7 +3703,7 @@ actualizarSummary();
 if (resumenCheckMessage) {
     if (standardDescuadre || especialDescuadre) {
         resumenCheckMessage.innerHTML =
-            "THE DETAILS ENTERED IN THE “Number of guests” AND “Number of rooms” SECTIONS DO NOT MATCH.<br>PLEASE CHECK THEM.";
+            "THE DETAILS ENTERED IN THE “ Number of guests ” AND “ Number of rooms ” SECTIONS DO NOT MATCH.<br>PLEASE CHECK THEM.";
 
         resumenCheckMessage.classList.add("show");
     } else {
@@ -4508,14 +4509,14 @@ const hoy =
                      <tr>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:left;">TYPE</th>
                          <th style="border:1px solid #bbb;font-size:11px;background:#f5f5f5;text-align:center;width:7%;font-weight:700;">ROOMS</th>
-                         <th style="border:1px solid #bbb;font-size:10px;border-right:4px solid #000;background:#f5f5f5;text-align:center;width:7%;font-weight:700;">GUESTS</th>
+                         <th style="border:1px solid #bbb;font-size:11px;border-right:4px solid #000;background:#f5f5f5;text-align:center;width:7%;font-weight:700;">GUESTS</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:left;">TYPE</th>
                          <th style="border:1px solid #bbb;font-size:11px;background:#f5f5f5;text-align:center;width:6.1667%;">ROOMS</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">AD</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">CHI</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">INF</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">INF+<br>COT</th>
-                         <th style="border:1px solid #bbb;font-size:9px;background:#f5f5f5;text-align:center;width:6.1665%;">GUESTS</th>
+                         <th style="border:1px solid #bbb;font-size:11px;background:#f5f5f5;text-align:center;width:6.1665%;">GUESTS</th>
                      </tr>
                      <tr>
                          <td style="border:1px solid #bbb;"><strong>Single</strong></td>
@@ -4724,7 +4725,7 @@ ${(() => {
     return `
         <div style="margin:18px 0 10px;padding:12px;border:1px solid #b94a48;border-radius:5px;background:#ffffff;color:#8a1f1f;font-weight:700;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.4;">
 
-            THE DETAILS ENTERED IN THE “NUMBER OF GUESTS” AND “NUMBER OF ROOMS” SECTIONS DO NOT MATCH.<br>
+            THE DETAILS ENTERED IN THE “ NUMBER OF GUESTS ” AND “ NUMBER OF ROOMS ” SECTIONS DO NOT MATCH.<br>
             PLEASE CHECK THEM.
 
             <div style="margin-top:12px;padding:10px;border:1px solid #ccc;border-radius:5px;color:#333;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:400;">
@@ -5071,7 +5072,7 @@ resumen_pax_total:
                  tipoGrupo,
 
                           observaciones:
-                 observaciones || "None"
+                 observaciones || "Sin comentarios"
 
          };
 

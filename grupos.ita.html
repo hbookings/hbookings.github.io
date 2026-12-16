@@ -689,7 +689,8 @@
 
 .special-room-total-summary span:first-child {
     font-size: 8px;
-    line-height: 1.1;
+    font-weight: 500;
+    line-height: 1;
     text-align: center;
 }
 
@@ -3697,7 +3698,7 @@ actualizarSummary();
 if (resumenCheckMessage) {
     if (standardDescuadre || especialDescuadre) {
         resumenCheckMessage.innerHTML =
-            "I DATI INSERITI NELLE SEZIONI «Numero di persone» E «Numero di camere» NON COINCIDONO.<br>PER FAVORE, VERIFICARE.";
+            "I DATI INSERITI NELLE SEZIONI « Numero di persone » E « Numero di camere » NON COINCIDONO.<br>PER FAVORE, VERIFICARE.";
 
         resumenCheckMessage.classList.add("show");
     } else {
@@ -4347,7 +4348,7 @@ const hoy =
          ========================== */
 
          const asunto_usuario =
-             "Nuova richiesta di prenotazione di gruppo " +
+             "Nuova Richiesta di Prenotazione di Gruppo " +
              nombreGrupoLimpio + ".";
 
          const mensaje_usuario = `
@@ -4715,7 +4716,7 @@ ${(() => {
 
     return `
         <div style="margin:18px 0 10px;padding:12px;border:1px solid #b94a48;border-radius:5px;background:#ffffff;color:#8a1f1f;font-weight:700;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.4;">
-            I DATI INSERITI NELLE SEZIONI «NUMERO DI PERSONE» E «NUMERO DI CAMERE» NON COINCIDONO.<br>
+            I DATI INSERITI NELLE SEZIONI « NUMERO DI PERSONE » E « NUMERO DI CAMERE » NON COINCIDONO.<br>
             PER FAVORE, VERIFICARLI.
 
             <div style="margin-top:12px;padding:10px;border:1px solid #ccc;border-radius:5px;color:#333;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:400;">
@@ -5059,7 +5060,7 @@ resumen_pax_total:
                  tipoGrupo,
 
                           observaciones:
-                 observaciones || "Ninguna"
+                 observaciones || "Sin comentarios"
 
          };
 

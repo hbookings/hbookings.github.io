@@ -689,7 +689,8 @@
 
 .special-room-total-summary span:first-child {
     font-size: 8px;
-    line-height: 1.1;
+    font-weight: 500;
+    line-height: 1;
     text-align: center;
 }
 
@@ -2118,7 +2119,7 @@
                      <h3 class="persons-section-title">
                          <span>NOMBRE DE PERSONNES EN CHAMBRES STANDARD</span>
                          <span class="persons-section-subtitle">
-                             (Individuelle, double, triple, quadruple)
+                             (Individuelle, Double, Triple, Quadruple)
                          </span>
                      </h3>
 
@@ -2184,7 +2185,7 @@
                      <h3 class="persons-section-title">
                          <span>NOMBRE DE PERSONNES EN CHAMBRES SPÉCIALES</span>
                          <span class="persons-section-subtitle">
-                             (Familiale, junior, supérieure, suite)
+                             (Familiale, Junior, Supérieure, Suite)
                          </span>
                      </h3>
 
@@ -2306,7 +2307,7 @@
             <h3 class="rooms-section-title">
                 <span>NOMBRE DE CHAMBRES STANDARD</span>
                 <span class="rooms-section-subtitle">
-                    (Individuelle, double, triple, quadruple)
+                    (Individuelle, Double, Triple, Quadruple)
                 </span>
             </h3>
 
@@ -2410,7 +2411,7 @@
             <h3 class="rooms-section-title">
                 <span>NOMBRE DE CHAMBRES SPÉCIALES</span>
                 <span class="rooms-section-subtitle">
-                    (Familiale, junior, supérieure, suite)
+                    (Familiale, Junior, Supérieure, Suite)
                 </span>
             </h3>
 
@@ -4346,7 +4347,7 @@ const hoy =
          ========================== */
 
          const asunto_usuario =
-             "Nouvelle demande de réservation de groupe " +
+             "Nouvelle Demande de Réservation de Groupe " +
              nombreGrupoLimpio + ".";
 
          const mensaje_usuario = `
@@ -4354,7 +4355,7 @@ const hoy =
 
                  <div style="text-align:center;margin-bottom:18px;">
                      <div style="font-size:18px;font-weight:700;letter-spacing:.5px;">RÉSERVATIONS D’HÔTEL</div>
-                     <div style="font-size:16px;font-weight:700;margin-top:5px;">Nouvelle demande de réservation de groupe ${escapeHTML(nombreGrupoLimpio)}</div>
+                     <div style="font-size:16px;font-weight:700;margin-top:5px;">Nouvelle Demande de Réservation de Groupe ${escapeHTML(nombreGrupoLimpio)}</div>
                  </div>
 
                  <h3 style="margin:14px 0 7px;border-bottom:2px solid #333;padding-bottom:4px;">COORDONNÉES</h3>
@@ -4384,11 +4385,11 @@ const hoy =
     <tr>
         <th width="50%" style="border:1px solid #bbb;border-right:4px solid #000;background:#e9e9e9;text-align:center;">
             NOMBRE DE PERSONNES EN CHAMBRES STANDARD<br>
-            <span style="font-size:11px;font-weight:normal;">Individuelle, double, triple, quadruple</span>
+            <span style="font-size:11px;font-weight:normal;">Individuelle, Double, Triple, Quadruple</span>
         </th>
         <th width="50%" style="border:1px solid #bbb;background:#e9e9e9;text-align:center;">
             NOMBRE DE PERSONNES EN CHAMBRES SPÉCIALES<br>
-            <span style="font-size:11px;font-weight:normal;">Familiale, junior, supérieure, suite</span>
+            <span style="font-size:11px;font-weight:normal;">Familiale, Junior, Supérieure, Suite</span>
         </th>
     </tr>
 
@@ -4495,8 +4496,8 @@ const hoy =
                          <col style="width:6.1665%;">
                      </colgroup>
                      <tr>
-                         <th colspan="3" style="border:1px solid #bbb;border-right:4px solid #000;background:#e9e9e9;text-align:center;width:38%;">NOMBRE DE CHAMBRES STANDARD<br><span style="font-size:11px;font-weight:normal;">Individuelle, double, triple, quadruple</span></th>
-                         <th colspan="7" style="border:1px solid #bbb;background:#e9e9e9;text-align:center;width:62%;">NOMBRE DE CHAMBRES SPÉCIALES<br><span style="font-size:11px;font-weight:normal;">Familiale, junior, supérieure, suite</span></th>
+                         <th colspan="3" style="border:1px solid #bbb;border-right:4px solid #000;background:#e9e9e9;text-align:center;width:38%;">NOMBRE DE CHAMBRES STANDARD<br><span style="font-size:11px;font-weight:normal;">Individuelle, Double, Triple, Quadruple</span></th>
+                         <th colspan="7" style="border:1px solid #bbb;background:#e9e9e9;text-align:center;width:62%;">NOMBRE DE CHAMBRES SPÉCIALES<br><span style="font-size:11px;font-weight:normal;">Familiale, Junior, Supérieure, Suite</span></th>
                      </tr>
                      <tr>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:left;">TYPE</th>
@@ -5058,7 +5059,7 @@ resumen_pax_total:
                  tipoGrupo,
 
                           observaciones:
-                 observaciones || "Aucune"
+                 observaciones || "Sin comentarios"
 
          };
 
