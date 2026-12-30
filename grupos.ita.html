@@ -1319,91 +1319,110 @@
 
 
 
-    /* =========================
-       RESUMEN
-    ========================== */
+/* =========================
+   RESUMEN
+========================== */
 
-    .summary-section {
-        margin-top: 24px;
-    }
-
-    .summary-table-wrap {
-        width: 100%;
-        overflow-x: hidden;
-        background-color: #ffffff;
-        border: 1px solid #cccccc;
-        border-radius: 4px;
-    }
-
-    .summary-table {
-        width: 100%;
-        min-width: 0;
-        border-collapse: collapse;
-        table-layout: fixed;
-    }
-
-    .summary-table th,
-    .summary-table td {
-        border: 1px solid #cccccc;
-        padding: 4px 3px;
-        text-align: center;
-        vertical-align: middle;
-        font-size: 9px;
-    }
-
-    .summary-table thead th {
-        color: #1e3d70;
-        font-weight: 600;
-        background-color: #ffffff;
-    }
-
-    .summary-table .summary-main-head {
-        font-size: 12px;
-        padding: 8px 5px;
-    }
-
-    .summary-table .summary-sub-head {
-        font-size: 9px;
-        font-weight: 500;
-    }
-
-    .summary-table .summary-total td {
-        color: #1e3d70;
-        font-weight: 600;
-        background-color: #ffffff;
-    }
-
-    .summary-table .summary-value {
-        color: #1e3d70;
-        font-weight: 600;
-    }
-
-    .summary-table .summary-check {
-        font-weight: 600;
-    }
-
-    .summary-table .summary-ok {
-        color: #1e3d70;
-    }
-
-    .summary-table .summary-warning {
-        color: #9a6700;
-    }
-
-    .summary-check-row td {
-        border-top: none;
-        font-size: 10px;
-        font-weight: 600;
-    }
-
-    .summary-table .summary-standard-edge {
-        border-right: 3px solid #000000 !important;
-        font-weight: 700 !important;
-    }
-
-.summary-table .summary-special-bold {
-    font-weight: 700 !important;
+.summary-section {
+    margin-top: 24px;
 }
+
+.summary-table-wrap {
+    width: 100%;
+    overflow-x: hidden;
+    background-color: #dbd9d9;
+    border: 1px solid #a8a8a8;
+    border-radius: 4px;
+}
+
+.summary-table {
+    width: 100%;
+    min-width: 0;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.summary-table th,
+.summary-table td {
+    border: 1px solid #a8a8a8;
+    padding: 4px 3px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 9px;
+    color: #1e3d70;
+    font-weight: 600;
+    background-color: #dbd9d9;
+}
+
+/* CABECERAS: SIN NEGRITA */
+
+.summary-table thead th,
+.summary-table thead th * {
+    color: #ffffff;
+    font-weight: 400 !important;
+    letter-spacing: 0.80px;
+    background-color: #1e3d70;
+    border: 1px solid #a8a8a8;
+}
+
+.summary-table .summary-main-head {
+    font-size: 12px;
+    padding: 8px 5px;
+}
+
+.summary-table .summary-sub-head {
+    font-size: 9px;
+}
+
+/* TOTALES */
+
+.summary-table .summary-total td {
+    color: #1e3d70;
+    font-weight: 700;
+    background-color: #dbd9d9;
+}
+
+.summary-table .summary-value {
+    color: #1e3d70;
+    font-weight: 700;
+}
+
+.summary-table .summary-check {
+    font-weight: 700;
+}
+
+.summary-table .summary-ok {
+    color: #1e3d70;
+}
+
+.summary-table .summary-warning {
+    color: #1e3d70;
+}
+
+/* FILAS DE COMPROBACIÓN */
+
+.summary-check-row td {
+    border-top: 1px solid #a8a8a8;
+    font-size: 10px;
+    font-weight: 700;
+    color: #1e3d70;
+    background-color: #dbd9d9;
+}
+
+/* DIVISIÓN VERTICAL DESTACADA */
+
+.summary-table .summary-standard-edge {
+    border-right: 4px solid #a8a8a8 !important;
+}
+
+/* NEGRITA SOLO EN EL CONTENIDO, NUNCA EN CABECERAS */
+
+.summary-table tbody .summary-standard-edge,
+.summary-table tbody .summary-special-bold {
+    font-weight: 600 !important;
+}
+
+/* MENSAJES DE COMPROBACIÓN */
 
 .summary-check-message,
 #diferenciasPaxHabitaciones {
@@ -1436,17 +1455,13 @@
     color: #8a1f1f;
 }
 
-
+/* ANIMACIÓN */
 
 @keyframes summaryBlink {
     50% {
         opacity: 0;
     }
 }
-
-
-
-
     /* =========================
        FOOTER
     ========================= */
@@ -2705,11 +2720,11 @@
                 <tr>
                     <th rowspan="2">TIPO</th>
                     <th rowspan="2">N. CAMERE</th>
-                    <th rowspan="2" class="summary-standard-edge">PERSONE</th>
+                    <th rowspan="2" class="summary-standard-edge">TOTALE PERSONE</th>
                     <th rowspan="2">TIPO</th>
                     <th rowspan="2">N. CAMERE</th>
                     <th colspan="4">PERSONE</th>
-                    <th rowspan="2" class="summary-special-bold">PERSONE</th>
+                    <th rowspan="2" class="summary-special-bold">TOTALE PERSONE</th>
                 </tr>
                 <tr>
                     <th>AD</th>
@@ -4503,14 +4518,14 @@ const hoy =
                      <tr>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:left;">TIPO</th>
                          <th style="border:1px solid #bbb;font-size:10px;background:#f5f5f5;text-align:center;width:7%;font-weight:700;">N. CAMERE</th>
-                         <th style="border:1px solid #bbb;font-size:9px;border-right:4px solid #000;background:#f5f5f5;text-align:center;width:7%;font-weight:700;">PERSONE</th>
+                         <th style="border:1px solid #bbb;font-size:9px;border-right:4px solid #000;background:#f5f5f5;text-align:center;width:7%;font-weight:700;">TOTALE PERSONE</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:left;">TIPO</th>
                          <th style="border:1px solid #bbb;font-size:10px;background:#f5f5f5;text-align:center;width:6.1667%;">N. CAMERE</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">AD</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">BAM</th>
                          <th style="border:1px solid #bbb;background:#f5f5f5;text-align:center;width:6.1667%;">NEO</th>
                          <th style="border:1px solid #bbb;font-size:9px;background:#f5f5f5;text-align:center;width:6.1667%;">NEO+CU</th>
-                         <th style="border:1px solid #bbb;font-size:9px;background:#f5f5f5;text-align:center;width:6.1665%;">PERSONE</th>
+                         <th style="border:1px solid #bbb;font-size:9px;background:#f5f5f5;text-align:center;width:6.1665%;">TOTALE PERSONE</th>
                      </tr>
                      <tr>
                          <td style="border:1px solid #bbb;"><strong>Camera singola</strong></td>
@@ -4736,7 +4751,7 @@ ${(() => {
 
 
                  <h3 style="margin:18px 0 7px;border-bottom:2px solid #333;padding-bottom:4px;">OSSERVAZIONI</h3>
-                 <div style="border:1px solid #bbb;padding:8px;min-height:30px;">${escapeHTML(observaciones || "Ninguna")}</div>
+                 <div style="border:1px solid #bbb;padding:8px;min-height:30px;">${escapeHTML(observaciones || "Nessun commento")}</div>
 
              </div>
          `;
